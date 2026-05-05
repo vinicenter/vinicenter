@@ -1,6 +1,6 @@
 <h1 align="center">Hi, call me vinicenter</h1>
 
-- 💻 I’m currently working at **@tech6group**
+- 💻 I’m currently working at **@multiplierx**
 
 - 🌱 I’m currently studying **Nuxt 3**
 
